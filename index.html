@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="Expensetracker.css">
+</head>
+<body class="pagebg">
+    <div>
+        <h1>Expense Tracker</h1>
+        <section class="dashbrd">
+            <div class="expdash">Expense Dashboard</div>
+            <div class="dashbdalgn">
+                <div class="expdashbd">
+                    <p>Income</p>
+                    <div id="income" class="inc">N0:00</div>
+                </div>
+                <div class="expdashbd">
+                    <p>Expenses</p>
+                    <div id="expenses" class="exp">N0:00</div>
+                </div>
+                <div class="expdashbd">
+                    <p>Balance</p>
+                    <div id="balance" class="bal">N0:00</div>
+                </div>
+            </div>
+        </section>
+        <div class="mainexp">
+            <section class="formsect">
+                <form class="formlayt" action="">
+                    <legend>Good Progress</legend>
+                    <div class="formdiv">
+                        <label for="">Description</label>
+                        <input id="inputDesc" class="input" type="text" placeholder="e.g. Salary, Transport">
+                    </div>
+                    <fieldset>
+                        <legend>Transact</legend>
+                        <div class="formdiv">
+                            <label for="">Amount</label>
+                            <input id="inputAmt" class="input" type="text">
+                        </div>
+                        <div class="formdiv">
+                            <legend>Transaction type</legend>
+                            <select id="transType">
+                                <option value="income">Income</option>
+                                <option value="expense">Expense</option>
+                            </select>
+                        </div>
+                    </fieldset>
+                    <div class="formdiv">
+                        <label for="">Category</label>
+                        <input id="inputCategory" class="input" type="text">
+                    </div>
+                    <div class="formdiv">
+                        <label for="">Date</label>
+                        <input id="inputDate" class="dateinpt" type="date">
+                    </div>
+                    <input id="expButton" class="inputbtn" type="button" value="Save Expense">
+                    <input type="file" id="importFile" accept=".csv">
+
+                    <button class="cancelBtn" id="cancelEdit">Cancel Edit</button>
+                    <button class="expbtn" id="exportBtn">Export to CSV</button>
+                </form>
+            </section>
+            <section>
+                <div class="histDiv">Transaction History</div>
+                <div class="transhistory">
+                    <div class="filDiv">Filter</div>
+                    <input type="text" id="searchInput" placeholder="Search transactions...">
+                    <select id="sortFilter">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="highest">Highest Amount</option>
+                        <option value="lowest">Lowest Amount</option>
+                    </select>
+                    <select id="typeFilter">
+                        <option value="all">All Transactions</option>
+                        <option value="income">Income Only</option>
+                        <option value="expense">Expenses Only</option>
+                    </select>
+                    <div class="lisDiv">Transaction list</div>
+                    <div id="transList"></div>
+                </div>
+            </section>
+            <section class="mntlysumry">
+                <div>
+                    <b>Monthly Summary</b>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="Expensetracker.js"></script>
+</body>
+
+</html>
